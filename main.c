@@ -37,7 +37,7 @@ int main() {
 
   fprintf(f , "P6\n");
   fprintf(f , "%d %d\n" , w , h);
-  fprintf(f , "255\n");\
+  fprintf(f , "255\n");
   
   float x1 = 0;
   float y1 = h;
